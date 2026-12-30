@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.env
+vectorstore/
+# RAG Intelligence runtime
+backend/.env
+backend/data/
+frontend/node_modules/
+frontend/dist/
+frontend/.env
