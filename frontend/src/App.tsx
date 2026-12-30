@@ -4,8 +4,7 @@ import { Bot, FileText, MessageSquare, Plus, Send, UploadCloud, Trash2, Sparkles
 type Doc = { id: string; filename: string; chunks: number; created_at?: string };
 type Source = { filename: string; page: number; score: number };
 type Message = { role: 'user' | 'assistant'; content: string; sources?: Source[] };
-const API = (import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000').replace(/\/$/, '');
-
+const API = '';
 export default function App() {
   const [token, setToken] = useState(() => localStorage.getItem('rag_token') || '');
   const [docs, setDocs] = useState<Doc[]>([]);
